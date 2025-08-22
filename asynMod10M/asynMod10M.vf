@@ -1,0 +1,155 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : asynMod10M.vf
+// /___/   /\     Timestamp : 08/17/2025 02:58:07
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog /home/ise/Share_with_vm/asynMod10M/asynMod10M.vf -w /home/ise/Share_with_vm/asynMod10M/asynMod10M.sch
+//Design Name: asynMod10M
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 100 ps / 10 ps
+
+module FJKC_HXILINX_asynMod10M(Q, C, CLR, J, K);
+   
+   output             Q;
+
+   input 	      C;	
+   input 	      CLR;	
+   input              J;
+   input              K;
+   
+   parameter INIT = 1'b0;
+   reg                Q = INIT;
+
+
+   always @(posedge C or posedge CLR)
+     begin
+	if (CLR)
+	  Q <= 1'b0;
+	else
+        begin
+           if(!J)
+           begin
+              if(K)
+              Q <= 1'b0;
+           end
+           else
+           begin
+              if(!K)
+              Q <= 1'b1;
+              else 
+              Q <= !Q;
+           end
+        end
+     end
+   
+endmodule
+`timescale 1ns / 1ps
+
+module asynMod10_MUSER_asynMod10M(clk_in, 
+                                  pout);
+
+    input clk_in;
+   output pout;
+   
+   wire XLXN_5;
+   wire XLXN_13;
+   wire XLXN_14;
+   wire XLXN_15;
+   wire XLXN_16;
+   wire XLXN_25;
+   wire XLXN_27;
+   wire XLXN_28;
+   wire XLXN_29;
+   wire pout_DUMMY;
+   
+   assign pout = pout_DUMMY;
+   (* HU_SET = "XLXI_1_0" *) 
+   FJKC_HXILINX_asynMod10M  XLXI_1 (.C(XLXN_16), 
+                                   .CLR(pout_DUMMY), 
+                                   .J(XLXN_5), 
+                                   .K(XLXN_5), 
+                                   .Q(XLXN_25));
+   (* HU_SET = "XLXI_2_1" *) 
+   FJKC_HXILINX_asynMod10M  XLXI_2 (.C(XLXN_13), 
+                                   .CLR(pout_DUMMY), 
+                                   .J(XLXN_5), 
+                                   .K(XLXN_5), 
+                                   .Q(XLXN_27));
+   (* HU_SET = "XLXI_3_2" *) 
+   FJKC_HXILINX_asynMod10M  XLXI_3 (.C(XLXN_14), 
+                                   .CLR(pout_DUMMY), 
+                                   .J(XLXN_5), 
+                                   .K(XLXN_5), 
+                                   .Q(XLXN_28));
+   (* HU_SET = "XLXI_4_3" *) 
+   FJKC_HXILINX_asynMod10M  XLXI_4 (.C(XLXN_15), 
+                                   .CLR(pout_DUMMY), 
+                                   .J(XLXN_5), 
+                                   .K(XLXN_5), 
+                                   .Q(XLXN_29));
+   INV  XLXI_5 (.I(XLXN_25), 
+               .O(XLXN_13));
+   INV  XLXI_6 (.I(XLXN_27), 
+               .O(XLXN_14));
+   INV  XLXI_7 (.I(XLXN_28), 
+               .O(XLXN_15));
+   INV  XLXI_8 (.I(clk_in), 
+               .O(XLXN_16));
+   AND2  XLXI_9 (.I0(XLXN_27), 
+                .I1(XLXN_29), 
+                .O(pout_DUMMY));
+   VCC  XLXI_10 (.P(XLXN_5));
+endmodule
+`timescale 1ns / 1ps
+
+module asynMod10M(cllk_in, 
+                  mod20M_out);
+
+    input cllk_in;
+   output mod20M_out;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_12;
+   
+   asynMod10_MUSER_asynMod10M  XLXI_1 (.clk_in(XLXN_6), 
+                                      .pout(XLXN_1));
+   asynMod10_MUSER_asynMod10M  XLXI_2 (.clk_in(XLXN_1), 
+                                      .pout(XLXN_2));
+   asynMod10_MUSER_asynMod10M  XLXI_3 (.clk_in(XLXN_2), 
+                                      .pout(XLXN_3));
+   asynMod10_MUSER_asynMod10M  XLXI_4 (.clk_in(XLXN_3), 
+                                      .pout(XLXN_4));
+   asynMod10_MUSER_asynMod10M  XLXI_5 (.clk_in(XLXN_4), 
+                                      .pout(XLXN_5));
+   asynMod10_MUSER_asynMod10M  XLXI_6 (.clk_in(XLXN_5), 
+                                      .pout(XLXN_10));
+   asynMod10_MUSER_asynMod10M  XLXI_7 (.clk_in(cllk_in), 
+                                      .pout(XLXN_6));
+   (* HU_SET = "XLXI_8_4" *) 
+   FJKC_HXILINX_asynMod10M  XLXI_8 (.C(XLXN_10), 
+                                   .CLR(XLXN_12), 
+                                   .J(XLXN_9), 
+                                   .K(XLXN_9), 
+                                   .Q(mod20M_out));
+   VCC  XLXI_9 (.P(XLXN_9));
+   GND  XLXI_10 (.G(XLXN_12));
+endmodule

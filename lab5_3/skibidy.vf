@@ -1,0 +1,520 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : skibidy.vf
+// /___/   /\     Timestamp : 08/18/2025 06:59:50
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog /home/ise/Share_with_vm/lab5_3/skibidy.vf -w /home/ise/Share_with_vm/lab5_3/skibidy.sch
+//Design Name: skibidy
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 100 ps / 10 ps
+
+module FJKC_HXILINX_skibidy(Q, C, CLR, J, K);
+   
+   output             Q;
+
+   input 	      C;	
+   input 	      CLR;	
+   input              J;
+   input              K;
+   
+   parameter INIT = 1'b0;
+   reg                Q = INIT;
+
+
+   always @(posedge C or posedge CLR)
+     begin
+	if (CLR)
+	  Q <= 1'b0;
+	else
+        begin
+           if(!J)
+           begin
+              if(K)
+              Q <= 1'b0;
+           end
+           else
+           begin
+              if(!K)
+              Q <= 1'b1;
+              else 
+              Q <= !Q;
+           end
+        end
+     end
+   
+endmodule
+`timescale 100 ps / 10 ps
+
+module FJKP_HXILINX_skibidy(Q, C, J, K, PRE);
+   
+   output             Q;
+
+   input 	      C;	
+   input              J;
+   input              K;
+   input 	      PRE;	
+   
+   parameter INIT = 1'b1;
+   reg                Q = INIT;
+
+   
+  always @(posedge C or posedge PRE)
+     begin
+	if (PRE)
+	  Q <= 1'b1;
+	else
+        begin
+           if(!J)
+           begin
+              if(K)
+              Q <= 1'b0;
+           end
+           else
+           begin
+              if(!K)
+              Q <= 1'b1;
+              else 
+              Q <= !Q;
+           end
+        end
+     end
+   
+endmodule
+`timescale 1ns / 1ps
+
+module segment_MUSER_skibidy(A, 
+                             B, 
+                             C, 
+                             D, 
+                             vcc, 
+                             a41, 
+                             b40, 
+                             Common, 
+                             c35, 
+                             d34, 
+                             e32, 
+                             f29, 
+                             g27, 
+                             p26);
+
+    input A;
+    input B;
+    input C;
+    input D;
+    input vcc;
+   output a41;
+   output b40;
+   output Common;
+   output c35;
+   output d34;
+   output e32;
+   output f29;
+   output g27;
+   output p26;
+   
+   wire XLXN_7;
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_11;
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_23;
+   wire XLXN_28;
+   wire XLXN_43;
+   wire XLXN_79;
+   wire XLXN_80;
+   wire XLXN_81;
+   wire XLXN_82;
+   wire XLXN_84;
+   wire XLXN_85;
+   wire XLXN_86;
+   wire XLXN_87;
+   wire XLXN_88;
+   wire XLXN_103;
+   wire XLXN_104;
+   wire XLXN_105;
+   wire XLXN_106;
+   wire XLXN_107;
+   wire XLXN_113;
+   wire XLXN_114;
+   wire XLXN_115;
+   wire XLXN_116;
+   wire XLXN_117;
+   wire XLXN_118;
+   wire XLXN_119;
+   wire XLXN_129;
+   wire XLXN_130;
+   wire XLXN_131;
+   wire XLXN_139;
+   wire XLXN_140;
+   wire XLXN_141;
+   
+   AND2  XLXI_2 (.I0(XLXN_11), 
+                .I1(XLXN_9), 
+                .O(XLXN_7));
+   AND2  XLXI_3 (.I0(B), 
+                .I1(D), 
+                .O(XLXN_8));
+   OR4  XLXI_4 (.I0(C), 
+               .I1(XLXN_8), 
+               .I2(XLXN_7), 
+               .I3(A), 
+               .O(a41));
+   INV  XLXI_5 (.I(B), 
+               .O(XLXN_9));
+   INV  XLXI_6 (.I(D), 
+               .O(XLXN_11));
+   AND2  XLXI_8 (.I0(D), 
+                .I1(C), 
+                .O(XLXN_20));
+   AND2  XLXI_9 (.I0(XLXN_23), 
+                .I1(XLXN_21), 
+                .O(XLXN_19));
+   INV  XLXI_10 (.I(C), 
+                .O(XLXN_21));
+   INV  XLXI_11 (.I(D), 
+                .O(XLXN_23));
+   INV  XLXI_12 (.I(B), 
+                .O(XLXN_28));
+   OR3  XLXI_13 (.I0(XLXN_20), 
+                .I1(XLXN_19), 
+                .I2(XLXN_28), 
+                .O(b40));
+   INV  XLXI_18 (.I(C), 
+                .O(XLXN_43));
+   OR3  XLXI_19 (.I0(B), 
+                .I1(D), 
+                .I2(XLXN_43), 
+                .O(c35));
+   OR5  XLXI_35 (.I0(XLXN_82), 
+                .I1(XLXN_81), 
+                .I2(XLXN_80), 
+                .I3(XLXN_79), 
+                .I4(A), 
+                .O(d34));
+   AND2  XLXI_36 (.I0(XLXN_85), 
+                 .I1(XLXN_84), 
+                 .O(XLXN_79));
+   AND2  XLXI_37 (.I0(C), 
+                 .I1(XLXN_86), 
+                 .O(XLXN_80));
+   AND2  XLXI_38 (.I0(C), 
+                 .I1(XLXN_87), 
+                 .O(XLXN_81));
+   AND3  XLXI_39 (.I0(D), 
+                 .I1(B), 
+                 .I2(XLXN_88), 
+                 .O(XLXN_82));
+   INV  XLXI_40 (.I(B), 
+                .O(XLXN_84));
+   INV  XLXI_41 (.I(D), 
+                .O(XLXN_85));
+   INV  XLXI_42 (.I(B), 
+                .O(XLXN_86));
+   INV  XLXI_43 (.I(D), 
+                .O(XLXN_87));
+   INV  XLXI_44 (.I(C), 
+                .O(XLXN_88));
+   AND2  XLXI_45 (.I0(XLXN_106), 
+                 .I1(XLXN_105), 
+                 .O(XLXN_103));
+   AND2  XLXI_46 (.I0(C), 
+                 .I1(XLXN_107), 
+                 .O(XLXN_104));
+   OR2  XLXI_47 (.I0(XLXN_104), 
+                .I1(XLXN_103), 
+                .O(e32));
+   INV  XLXI_48 (.I(B), 
+                .O(XLXN_105));
+   INV  XLXI_49 (.I(D), 
+                .O(XLXN_106));
+   INV  XLXI_50 (.I(D), 
+                .O(XLXN_107));
+   OR4  XLXI_51 (.I0(XLXN_119), 
+                .I1(XLXN_118), 
+                .I2(XLXN_117), 
+                .I3(A), 
+                .O(f29));
+   AND2  XLXI_52 (.I0(B), 
+                 .I1(XLXN_113), 
+                 .O(XLXN_117));
+   AND2  XLXI_53 (.I0(B), 
+                 .I1(XLXN_114), 
+                 .O(XLXN_118));
+   AND2  XLXI_54 (.I0(XLXN_116), 
+                 .I1(XLXN_115), 
+                 .O(XLXN_119));
+   INV  XLXI_55 (.I(C), 
+                .O(XLXN_113));
+   INV  XLXI_56 (.I(D), 
+                .O(XLXN_114));
+   INV  XLXI_57 (.I(C), 
+                .O(XLXN_115));
+   INV  XLXI_58 (.I(D), 
+                .O(XLXN_116));
+   OR4  XLXI_59 (.I0(A), 
+                .I1(XLXN_139), 
+                .I2(XLXN_140), 
+                .I3(XLXN_141), 
+                .O(g27));
+   AND2  XLXI_60 (.I0(C), 
+                 .I1(XLXN_129), 
+                 .O(XLXN_141));
+   AND2  XLXI_61 (.I0(XLXN_131), 
+                 .I1(C), 
+                 .O(XLXN_140));
+   AND2  XLXI_62 (.I0(B), 
+                 .I1(XLXN_130), 
+                 .O(XLXN_139));
+   INV  XLXI_63 (.I(B), 
+                .O(XLXN_129));
+   INV  XLXI_64 (.I(D), 
+                .O(XLXN_131));
+   INV  XLXI_65 (.I(C), 
+                .O(XLXN_130));
+   GND  XLXI_66 (.G(p26));
+   INV  XLXI_67 (.I(vcc), 
+                .O(Common));
+endmodule
+`timescale 1ns / 1ps
+
+module asynMod10_MUSER_skibidy(clk_in, 
+                               pout);
+
+    input clk_in;
+   output pout;
+   
+   wire XLXN_5;
+   wire XLXN_13;
+   wire XLXN_14;
+   wire XLXN_15;
+   wire XLXN_16;
+   wire XLXN_25;
+   wire XLXN_27;
+   wire XLXN_28;
+   wire XLXN_29;
+   wire pout_DUMMY;
+   
+   assign pout = pout_DUMMY;
+   (* HU_SET = "XLXI_1_0" *) 
+   FJKC_HXILINX_skibidy  XLXI_1 (.C(XLXN_16), 
+                                .CLR(pout_DUMMY), 
+                                .J(XLXN_5), 
+                                .K(XLXN_5), 
+                                .Q(XLXN_25));
+   (* HU_SET = "XLXI_2_1" *) 
+   FJKC_HXILINX_skibidy  XLXI_2 (.C(XLXN_13), 
+                                .CLR(pout_DUMMY), 
+                                .J(XLXN_5), 
+                                .K(XLXN_5), 
+                                .Q(XLXN_27));
+   (* HU_SET = "XLXI_3_2" *) 
+   FJKC_HXILINX_skibidy  XLXI_3 (.C(XLXN_14), 
+                                .CLR(pout_DUMMY), 
+                                .J(XLXN_5), 
+                                .K(XLXN_5), 
+                                .Q(XLXN_28));
+   (* HU_SET = "XLXI_4_3" *) 
+   FJKC_HXILINX_skibidy  XLXI_4 (.C(XLXN_15), 
+                                .CLR(pout_DUMMY), 
+                                .J(XLXN_5), 
+                                .K(XLXN_5), 
+                                .Q(XLXN_29));
+   INV  XLXI_5 (.I(XLXN_25), 
+               .O(XLXN_13));
+   INV  XLXI_6 (.I(XLXN_27), 
+               .O(XLXN_14));
+   INV  XLXI_7 (.I(XLXN_28), 
+               .O(XLXN_15));
+   INV  XLXI_8 (.I(clk_in), 
+               .O(XLXN_16));
+   AND2  XLXI_9 (.I0(XLXN_27), 
+                .I1(XLXN_29), 
+                .O(pout_DUMMY));
+   VCC  XLXI_10 (.P(XLXN_5));
+endmodule
+`timescale 1ns / 1ps
+
+module asynMod10M_MUSER_skibidy(cllk_in, 
+                                mod20M_out);
+
+    input cllk_in;
+   output mod20M_out;
+   
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_9;
+   wire XLXN_10;
+   wire XLXN_12;
+   
+   asynMod10_MUSER_skibidy  XLXI_1 (.clk_in(XLXN_6), 
+                                   .pout(XLXN_1));
+   asynMod10_MUSER_skibidy  XLXI_2 (.clk_in(XLXN_1), 
+                                   .pout(XLXN_2));
+   asynMod10_MUSER_skibidy  XLXI_3 (.clk_in(XLXN_2), 
+                                   .pout(XLXN_3));
+   asynMod10_MUSER_skibidy  XLXI_4 (.clk_in(XLXN_3), 
+                                   .pout(XLXN_4));
+   asynMod10_MUSER_skibidy  XLXI_5 (.clk_in(XLXN_4), 
+                                   .pout(XLXN_5));
+   asynMod10_MUSER_skibidy  XLXI_6 (.clk_in(XLXN_5), 
+                                   .pout(XLXN_10));
+   asynMod10_MUSER_skibidy  XLXI_7 (.clk_in(cllk_in), 
+                                   .pout(XLXN_6));
+   (* HU_SET = "XLXI_8_4" *) 
+   FJKC_HXILINX_skibidy  XLXI_8 (.C(XLXN_10), 
+                                .CLR(XLXN_12), 
+                                .J(XLXN_9), 
+                                .K(XLXN_9), 
+                                .Q(mod20M_out));
+   VCC  XLXI_9 (.P(XLXN_9));
+   GND  XLXI_10 (.G(XLXN_12));
+endmodule
+`timescale 1ns / 1ps
+
+module skibidy(osc123, 
+               a41, 
+               b40, 
+               com30, 
+               c35, 
+               d34, 
+               e32, 
+               f29, 
+               g27, 
+               no33, 
+               no43, 
+               no44, 
+               p26);
+
+    input osc123;
+   output a41;
+   output b40;
+   output com30;
+   output c35;
+   output d34;
+   output e32;
+   output f29;
+   output g27;
+   output no33;
+   output no43;
+   output no44;
+   output p26;
+   
+   wire A;
+   wire B;
+   wire C;
+   wire D;
+   wire XLXN_3;
+   wire XLXN_9;
+   wire XLXN_23;
+   wire XLXN_45;
+   wire XLXN_50;
+   wire XLXN_57;
+   wire XLXN_71;
+   wire XLXN_72;
+   wire XLXN_73;
+   wire XLXN_87;
+   wire XLXN_88;
+   wire XLXN_93;
+   wire XLXN_95;
+   wire XLXN_97;
+   wire XLXN_100;
+   wire XLXN_101;
+   
+   (* HU_SET = "XLXI_2_5" *) 
+   FJKC_HXILINX_skibidy  XLXI_2 (.C(XLXN_50), 
+                                .CLR(XLXN_45), 
+                                .J(XLXN_3), 
+                                .K(XLXN_87), 
+                                .Q(C));
+   (* HU_SET = "XLXI_3_6" *) 
+   FJKC_HXILINX_skibidy  XLXI_3 (.C(XLXN_50), 
+                                .CLR(XLXN_45), 
+                                .J(C), 
+                                .K(XLXN_71), 
+                                .Q(B));
+   (* HU_SET = "XLXI_4_7" *) 
+   FJKC_HXILINX_skibidy  XLXI_4 (.C(XLXN_50), 
+                                .CLR(XLXN_45), 
+                                .J(XLXN_73), 
+                                .K(XLXN_72), 
+                                .Q(A));
+   (* HU_SET = "XLXI_9_8" *) 
+   FJKP_HXILINX_skibidy  XLXI_9 (.C(XLXN_50), 
+                                .J(B), 
+                                .K(XLXN_93), 
+                                .PRE(XLXN_9), 
+                                .Q(D));
+   INV  XLXI_12 (.I(A), 
+                .O(XLXN_23));
+   AND2  XLXI_13 (.I0(D), 
+                 .I1(C), 
+                 .O(XLXN_71));
+   AND2  XLXI_15 (.I0(D), 
+                 .I1(C), 
+                 .O(XLXN_73));
+   VCC  XLXI_16 (.P(XLXN_72));
+   asynMod10M_MUSER_skibidy  XLXI_20 (.cllk_in(osc123), 
+                                     .mod20M_out(XLXN_50));
+   segment_MUSER_skibidy  XLXI_21 (.A(A), 
+                                  .B(B), 
+                                  .C(C), 
+                                  .D(D), 
+                                  .vcc(XLXN_57), 
+                                  .a41(a41), 
+                                  .b40(b40), 
+                                  .Common(com30), 
+                                  .c35(c35), 
+                                  .d34(d34), 
+                                  .e32(e32), 
+                                  .f29(f29), 
+                                  .g27(g27), 
+                                  .p26(p26));
+   VCC  XLXI_22 (.P(XLXN_57));
+   AND2  XLXI_26 (.I0(D), 
+                 .I1(XLXN_23), 
+                 .O(XLXN_3));
+   OR2  XLXI_28 (.I0(XLXN_88), 
+                .I1(D), 
+                .O(XLXN_87));
+   AND2  XLXI_30 (.I0(XLXN_95), 
+                 .I1(XLXN_97), 
+                 .O(XLXN_93));
+   INV  XLXI_31 (.I(C), 
+                .O(XLXN_97));
+   INV  XLXI_32 (.I(A), 
+                .O(XLXN_95));
+   GND  XLXI_33 (.G(XLXN_45));
+   INV  XLXI_34 (.I(D), 
+                .O(XLXN_100));
+   INV  XLXI_35 (.I(B), 
+                .O(XLXN_101));
+   AND2  XLXI_36 (.I0(XLXN_100), 
+                 .I1(XLXN_101), 
+                 .O(XLXN_88));
+   VCC  XLXI_37 (.P(no33));
+   VCC  XLXI_38 (.P(no43));
+   VCC  XLXI_39 (.P(no44));
+   AND4B4  XLXI_40 (.I0(D), 
+                   .I1(C), 
+                   .I2(B), 
+                   .I3(A), 
+                   .O(XLXN_9));
+endmodule

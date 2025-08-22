@@ -1,0 +1,14 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Mon Aug 04 06:31:14 2025
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "s0" LOCATE = SITE "P80" LEVEL 1;
+COMP "s2" LOCATE = SITE "P81" LEVEL 1;
+COMP "s3" LOCATE = SITE "P82" LEVEL 1;
+COMP "a" LOCATE = SITE "P66" LEVEL 1;
+COMP "b" LOCATE = SITE "P62" LEVEL 1;
+COMP "c" LOCATE = SITE "P61" LEVEL 1;
+COMP "d" LOCATE = SITE "P59" LEVEL 1;
+SCHEMATIC END;
+

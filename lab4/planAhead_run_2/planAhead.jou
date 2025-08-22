@@ -1,0 +1,34 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:24:36 MDT 2013
+# Start of session at: Mon Jul 21 08:07:14 2025
+# Process ID: 3290
+# Log file: /home/ise/Share_with_vm/lab4/planAhead_run_2/planAhead.log
+# Journal file: /home/ise/Share_with_vm/lab4/planAhead_run_2/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source /home/ise/Share_with_vm/lab4/pa.fromNetlist.tcl
+startgroup
+set_property package_pin P59 [get_ports a]
+endgroup
+startgroup
+set_property package_pin P66 [get_ports b]
+endgroup
+startgroup
+set_property package_pin P62 [get_ports a]
+endgroup
+startgroup
+set_property package_pin P82 [get_ports x]
+endgroup
+save_constraints
+startgroup
+set_property package_pin P81 [get_ports y]
+endgroup
+save_constraints
+startgroup
+set_property package_pin P80 [get_ports x]
+endgroup
+startgroup
+set_property package_pin P82 [get_ports y]
+endgroup
+save_constraints

@@ -1,0 +1,217 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : segment.vf
+// /___/   /\     Timestamp : 08/06/2025 16:52:22
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog /home/ise/Share_with_vm/seven-segment/segment.vf -w /home/ise/Share_with_vm/seven-segment/segment.sch
+//Design Name: segment
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 1ns / 1ps
+
+module segment(A, 
+               B, 
+               C, 
+               D, 
+               vcc, 
+               a_1, 
+               b_2, 
+               Common, 
+               c_3, 
+               d_4, 
+               e_5, 
+               f_6, 
+               g_7, 
+               p_8);
+
+    input A;
+    input B;
+    input C;
+    input D;
+    input vcc;
+   output a_1;
+   output b_2;
+   output Common;
+   output c_3;
+   output d_4;
+   output e_5;
+   output f_6;
+   output g_7;
+   output p_8;
+   
+   wire XLXN_7;
+   wire XLXN_8;
+   wire XLXN_9;
+   wire XLXN_11;
+   wire XLXN_19;
+   wire XLXN_20;
+   wire XLXN_21;
+   wire XLXN_23;
+   wire XLXN_28;
+   wire XLXN_43;
+   wire XLXN_79;
+   wire XLXN_80;
+   wire XLXN_81;
+   wire XLXN_82;
+   wire XLXN_84;
+   wire XLXN_85;
+   wire XLXN_86;
+   wire XLXN_87;
+   wire XLXN_88;
+   wire XLXN_103;
+   wire XLXN_104;
+   wire XLXN_105;
+   wire XLXN_106;
+   wire XLXN_107;
+   wire XLXN_113;
+   wire XLXN_114;
+   wire XLXN_115;
+   wire XLXN_116;
+   wire XLXN_117;
+   wire XLXN_118;
+   wire XLXN_119;
+   wire XLXN_129;
+   wire XLXN_130;
+   wire XLXN_131;
+   wire XLXN_139;
+   wire XLXN_140;
+   wire XLXN_141;
+   
+   AND2  XLXI_2 (.I0(XLXN_11), 
+                .I1(XLXN_9), 
+                .O(XLXN_7));
+   AND2  XLXI_3 (.I0(B), 
+                .I1(D), 
+                .O(XLXN_8));
+   OR4  XLXI_4 (.I0(C), 
+               .I1(XLXN_8), 
+               .I2(XLXN_7), 
+               .I3(A), 
+               .O(a_1));
+   INV  XLXI_5 (.I(B), 
+               .O(XLXN_9));
+   INV  XLXI_6 (.I(D), 
+               .O(XLXN_11));
+   AND2  XLXI_8 (.I0(D), 
+                .I1(C), 
+                .O(XLXN_20));
+   AND2  XLXI_9 (.I0(XLXN_23), 
+                .I1(XLXN_21), 
+                .O(XLXN_19));
+   INV  XLXI_10 (.I(C), 
+                .O(XLXN_21));
+   INV  XLXI_11 (.I(D), 
+                .O(XLXN_23));
+   INV  XLXI_12 (.I(B), 
+                .O(XLXN_28));
+   OR3  XLXI_13 (.I0(XLXN_20), 
+                .I1(XLXN_19), 
+                .I2(XLXN_28), 
+                .O(b_2));
+   INV  XLXI_18 (.I(C), 
+                .O(XLXN_43));
+   OR3  XLXI_19 (.I0(B), 
+                .I1(D), 
+                .I2(XLXN_43), 
+                .O(c_3));
+   OR5  XLXI_35 (.I0(XLXN_82), 
+                .I1(XLXN_81), 
+                .I2(XLXN_80), 
+                .I3(XLXN_79), 
+                .I4(A), 
+                .O(d_4));
+   AND2  XLXI_36 (.I0(XLXN_85), 
+                 .I1(XLXN_84), 
+                 .O(XLXN_79));
+   AND2  XLXI_37 (.I0(C), 
+                 .I1(XLXN_86), 
+                 .O(XLXN_80));
+   AND2  XLXI_38 (.I0(C), 
+                 .I1(XLXN_87), 
+                 .O(XLXN_81));
+   AND3  XLXI_39 (.I0(D), 
+                 .I1(B), 
+                 .I2(XLXN_88), 
+                 .O(XLXN_82));
+   INV  XLXI_40 (.I(B), 
+                .O(XLXN_84));
+   INV  XLXI_41 (.I(D), 
+                .O(XLXN_85));
+   INV  XLXI_42 (.I(B), 
+                .O(XLXN_86));
+   INV  XLXI_43 (.I(D), 
+                .O(XLXN_87));
+   INV  XLXI_44 (.I(C), 
+                .O(XLXN_88));
+   AND2  XLXI_45 (.I0(XLXN_106), 
+                 .I1(XLXN_105), 
+                 .O(XLXN_103));
+   AND2  XLXI_46 (.I0(C), 
+                 .I1(XLXN_107), 
+                 .O(XLXN_104));
+   OR2  XLXI_47 (.I0(XLXN_104), 
+                .I1(XLXN_103), 
+                .O(e_5));
+   INV  XLXI_48 (.I(B), 
+                .O(XLXN_105));
+   INV  XLXI_49 (.I(D), 
+                .O(XLXN_106));
+   INV  XLXI_50 (.I(D), 
+                .O(XLXN_107));
+   OR4  XLXI_51 (.I0(XLXN_119), 
+                .I1(XLXN_118), 
+                .I2(XLXN_117), 
+                .I3(A), 
+                .O(f_6));
+   AND2  XLXI_52 (.I0(B), 
+                 .I1(XLXN_113), 
+                 .O(XLXN_117));
+   AND2  XLXI_53 (.I0(B), 
+                 .I1(XLXN_114), 
+                 .O(XLXN_118));
+   AND2  XLXI_54 (.I0(XLXN_116), 
+                 .I1(XLXN_115), 
+                 .O(XLXN_119));
+   INV  XLXI_55 (.I(C), 
+                .O(XLXN_113));
+   INV  XLXI_56 (.I(D), 
+                .O(XLXN_114));
+   INV  XLXI_57 (.I(C), 
+                .O(XLXN_115));
+   INV  XLXI_58 (.I(D), 
+                .O(XLXN_116));
+   OR4  XLXI_59 (.I0(A), 
+                .I1(XLXN_139), 
+                .I2(XLXN_140), 
+                .I3(XLXN_141), 
+                .O(g_7));
+   AND2  XLXI_60 (.I0(C), 
+                 .I1(XLXN_129), 
+                 .O(XLXN_141));
+   AND2  XLXI_61 (.I0(XLXN_131), 
+                 .I1(C), 
+                 .O(XLXN_140));
+   AND2  XLXI_62 (.I0(B), 
+                 .I1(XLXN_130), 
+                 .O(XLXN_139));
+   INV  XLXI_63 (.I(B), 
+                .O(XLXN_129));
+   INV  XLXI_64 (.I(D), 
+                .O(XLXN_131));
+   INV  XLXI_65 (.I(C), 
+                .O(XLXN_130));
+   GND  XLXI_66 (.G(p_8));
+   INV  XLXI_67 (.I(vcc), 
+                .O(Common));
+endmodule

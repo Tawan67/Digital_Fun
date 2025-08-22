@@ -1,0 +1,78 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 3 -n
+3 -fastpaths -xml segment.twx segment.ncd -o segment.twr segment.pcf -ucf
+key2.ucf
+
+Design file:              segment.ncd
+Physical constraint file: segment.pcf
+Device,package,speed:     xc6slx9,tqg144,C,-3 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+A              |a_1            |    7.482|
+A              |d_4            |    7.362|
+A              |f_6            |    8.484|
+A              |g_7            |    8.704|
+B              |a_1            |    7.955|
+B              |b_2            |    7.665|
+B              |c_3            |    7.318|
+B              |d_4            |    7.639|
+B              |e_5            |    7.372|
+B              |f_6            |    7.949|
+B              |g_7            |    8.273|
+C              |a_1            |    7.859|
+C              |b_2            |    8.043|
+C              |c_3            |    7.410|
+C              |d_4            |    7.396|
+C              |e_5            |    7.453|
+C              |f_6            |    8.427|
+C              |g_7            |    8.536|
+D              |a_1            |    7.367|
+D              |b_2            |    7.416|
+D              |c_3            |    7.340|
+D              |d_4            |    7.403|
+D              |e_5            |    7.032|
+D              |f_6            |    8.181|
+D              |g_7            |    8.173|
+vcc            |Common         |    7.057|
+---------------+---------------+---------+
+
+
+Analysis completed Wed Aug  6 16:53:42 2025 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 381 MB
+
+
+

@@ -1,0 +1,184 @@
+////////////////////////////////////////////////////////////////////////////////
+// Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+////////////////////////////////////////////////////////////////////////////////
+//   ____  ____ 
+//  /   /\/   / 
+// /___/  \  /    Vendor: Xilinx 
+// \   \   \/     Version : 14.7
+//  \   \         Application : sch2hdl
+//  /   /         Filename : synod10M.vf
+// /___/   /\     Timestamp : 08/15/2025 17:49:59
+// \   \  /  \ 
+//  \___\/\___\ 
+//
+//Command: sch2hdl -intstyle ise -family spartan6 -verilog /home/ise/Share_with_vm/sybMod10M/synod10M.vf -w /home/ise/Share_with_vm/sybMod10M/synod10M.sch
+//Design Name: synod10M
+//Device: spartan6
+//Purpose:
+//    This verilog netlist is translated from an ECS schematic.It can be 
+//    synthesized and simulated, but it should not be modified. 
+//
+`timescale 100 ps / 10 ps
+
+module FJKC_HXILINX_synod10M(Q, C, CLR, J, K);
+   
+   output             Q;
+
+   input 	      C;	
+   input 	      CLR;	
+   input              J;
+   input              K;
+   
+   parameter INIT = 1'b0;
+   reg                Q = INIT;
+
+
+   always @(posedge C or posedge CLR)
+     begin
+	if (CLR)
+	  Q <= 1'b0;
+	else
+        begin
+           if(!J)
+           begin
+              if(K)
+              Q <= 1'b0;
+           end
+           else
+           begin
+              if(!K)
+              Q <= 1'b1;
+              else 
+              Q <= !Q;
+           end
+        end
+     end
+   
+endmodule
+`timescale 1ns / 1ps
+
+module synMod10_MUSER_synod10M(f_in, 
+                               in123, 
+                               pout);
+
+    input f_in;
+    input in123;
+   output pout;
+   
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_7;
+   wire XLXN_11;
+   wire XLXN_12;
+   wire XLXN_15;
+   wire XLXN_16;
+   wire XLXN_21;
+   wire XLXN_22;
+   wire pout_DUMMY;
+   
+   assign pout = pout_DUMMY;
+   (* HU_SET = "XLXI_1_0" *) 
+   FJKC_HXILINX_synod10M  XLXI_1 (.C(in123), 
+                                 .CLR(XLXN_16), 
+                                 .J(f_in), 
+                                 .K(f_in), 
+                                 .Q(XLXN_3));
+   (* HU_SET = "XLXI_2_1" *) 
+   FJKC_HXILINX_synod10M  XLXI_2 (.C(in123), 
+                                 .CLR(XLXN_16), 
+                                 .J(XLXN_4), 
+                                 .K(XLXN_4), 
+                                 .Q(XLXN_7));
+   (* HU_SET = "XLXI_3_2" *) 
+   FJKC_HXILINX_synod10M  XLXI_3 (.C(in123), 
+                                 .CLR(XLXN_16), 
+                                 .J(XLXN_22), 
+                                 .K(XLXN_22), 
+                                 .Q(XLXN_11));
+   (* HU_SET = "XLXI_4_3" *) 
+   FJKC_HXILINX_synod10M  XLXI_4 (.C(in123), 
+                                 .CLR(XLXN_16), 
+                                 .J(XLXN_12), 
+                                 .K(XLXN_12), 
+                                 .Q(XLXN_15));
+   AND2  XLXI_5 (.I0(XLXN_3), 
+                .I1(f_in), 
+                .O(XLXN_4));
+   AND3  XLXI_6 (.I0(XLXN_4), 
+                .I1(XLXN_7), 
+                .I2(XLXN_3), 
+                .O(XLXN_22));
+   AND4  XLXI_7 (.I0(XLXN_4), 
+                .I1(XLXN_3), 
+                .I2(XLXN_7), 
+                .I3(XLXN_11), 
+                .O(XLXN_12));
+   AND5  XLXI_8 (.I0(XLXN_4), 
+                .I1(XLXN_3), 
+                .I2(XLXN_7), 
+                .I3(XLXN_11), 
+                .I4(XLXN_15), 
+                .O(XLXN_21));
+   AND2  XLXI_10 (.I0(XLXN_22), 
+                 .I1(XLXN_21), 
+                 .O(pout_DUMMY));
+   AND2  XLXI_11 (.I0(XLXN_4), 
+                 .I1(pout_DUMMY), 
+                 .O(XLXN_16));
+endmodule
+`timescale 1ns / 1ps
+
+module synod10M(OSC, 
+                p80, 
+                p81, 
+                p82);
+
+    input OSC;
+   output p80;
+   output p81;
+   output p82;
+   
+   wire ko;
+   wire XLXN_1;
+   wire XLXN_2;
+   wire XLXN_3;
+   wire XLXN_4;
+   wire XLXN_5;
+   wire XLXN_6;
+   wire XLXN_16;
+   wire p81_DUMMY;
+   wire p82_DUMMY;
+   
+   assign p81 = p81_DUMMY;
+   assign p82 = p82_DUMMY;
+   synMod10_MUSER_synod10M  XLXI_1 (.f_in(XLXN_16), 
+                                   .in123(ko), 
+                                   .pout(XLXN_1));
+   synMod10_MUSER_synod10M  XLXI_2 (.f_in(XLXN_1), 
+                                   .in123(ko), 
+                                   .pout(XLXN_2));
+   synMod10_MUSER_synod10M  XLXI_3 (.f_in(XLXN_2), 
+                                   .in123(ko), 
+                                   .pout(XLXN_3));
+   synMod10_MUSER_synod10M  XLXI_4 (.f_in(XLXN_3), 
+                                   .in123(ko), 
+                                   .pout(XLXN_4));
+   synMod10_MUSER_synod10M  XLXI_5 (.f_in(XLXN_4), 
+                                   .in123(ko), 
+                                   .pout(XLXN_5));
+   synMod10_MUSER_synod10M  XLXI_6 (.f_in(XLXN_5), 
+                                   .in123(ko), 
+                                   .pout(XLXN_6));
+   synMod10_MUSER_synod10M  XLXI_7 (.f_in(XLXN_6), 
+                                   .in123(ko), 
+                                   .pout(p82_DUMMY));
+   VCC  XLXI_8 (.P(XLXN_16));
+   BUFG  XLXI_9 (.I(OSC), 
+                .O(ko));
+   synMod10_MUSER_synod10M  XLXI_10 (.f_in(p82_DUMMY), 
+                                    .in123(ko), 
+                                    .pout(p81_DUMMY));
+   synMod10_MUSER_synod10M  XLXI_11 (.f_in(p81_DUMMY), 
+                                    .in123(ko), 
+                                    .pout(p80));
+endmodule

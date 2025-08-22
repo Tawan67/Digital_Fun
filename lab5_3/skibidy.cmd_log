@@ -1,0 +1,30 @@
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.xst" -ofn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ff.ucf -uc ss.ucf -p xc6slx9-tqg144-3 skibidy.ngc skibidy.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o skibidy_map.ncd skibidy.ngd skibidy.pcf 
+par -w -intstyle ise -ol high -mt off skibidy_map.ncd skibidy.ncd skibidy.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml skibidy.twx skibidy.ncd -o skibidy.twr skibidy.pcf -ucf ff.ucf -ucf ss.ucf 
+bitgen -intstyle ise -f skibidy.ut skibidy.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.xst" -ofn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ff.ucf -uc ss.ucf -p xc6slx9-tqg144-3 skibidy.ngc skibidy.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o skibidy_map.ncd skibidy.ngd skibidy.pcf 
+par -w -intstyle ise -ol high -mt off skibidy_map.ncd skibidy.ncd skibidy.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml skibidy.twx skibidy.ncd -o skibidy.twr skibidy.pcf -ucf ff.ucf -ucf ss.ucf 
+bitgen -intstyle ise -f skibidy.ut skibidy.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.xst" -ofn "/home/ise/Share_with_vm/test_syn_count_10/skibidy.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ff.ucf -uc ss.ucf -p xc6slx9-tqg144-3 skibidy.ngc skibidy.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o skibidy_map.ncd skibidy.ngd skibidy.pcf 
+par -w -intstyle ise -ol high -mt off skibidy_map.ncd skibidy.ncd skibidy.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml skibidy.twx skibidy.ncd -o skibidy.twr skibidy.pcf -ucf ff.ucf -ucf ss.ucf 
+bitgen -intstyle ise -f skibidy.ut skibidy.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/lab5_3/skibidy.xst" -ofn "/home/ise/Share_with_vm/lab5_3/skibidy.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ff.ucf -uc ss.ucf -p xc6slx9-tqg144-3 skibidy.ngc skibidy.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o skibidy_map.ncd skibidy.ngd skibidy.pcf 
+par -w -intstyle ise -ol high -mt off skibidy_map.ncd skibidy.ncd skibidy.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml skibidy.twx skibidy.ncd -o skibidy.twr skibidy.pcf -ucf ff.ucf -ucf ss.ucf 
+bitgen -intstyle ise -f skibidy.ut skibidy.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/lab5_3/skibidy.xst" -ofn "/home/ise/Share_with_vm/lab5_3/skibidy.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ff.ucf -uc ss.ucf -p xc6slx9-tqg144-3 skibidy.ngc skibidy.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o skibidy_map.ncd skibidy.ngd skibidy.pcf 
+par -w -intstyle ise -ol high -mt off skibidy_map.ncd skibidy.ncd skibidy.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml skibidy.twx skibidy.ncd -o skibidy.twr skibidy.pcf -ucf ff.ucf -ucf ss.ucf 
+bitgen -intstyle ise -f skibidy.ut skibidy.ncd 

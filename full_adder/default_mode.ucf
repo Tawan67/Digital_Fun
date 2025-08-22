@@ -1,0 +1,9 @@
+
+
+NET "a" LOC = P66;
+NET "b" LOC = P62;
+NET "c" LOC = P61;
+NET "d" LOC = P59;
+NET "s0" LOC = P80;
+NET "s2" LOC = P81;
+NET "s3" LOC = P82;

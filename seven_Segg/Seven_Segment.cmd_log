@@ -1,0 +1,41 @@
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc Seven_Segment.ucf -uc aa.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf Seven_Segment.ucf -ucf aa.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf aa.ucf -ucf Seven_Segment.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf aa.ucf -ucf Seven_Segment.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf aa.ucf -ucf Seven_Segment.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf aa.ucf -ucf Seven_Segment.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml Seven_Segment.twx Seven_Segment.ncd -o Seven_Segment.twr Seven_Segment.pcf -ucf aa.ucf -ucf Seven_Segment.ucf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.xst" -ofn "/home/ise/Share_with_vm/seven_Segg/Seven_Segment.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc aa.ucf -uc Seven_Segment.ucf -p xc6slx9-tqg144-3 Seven_Segment.ngc Seven_Segment.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o Seven_Segment_map.ncd Seven_Segment.ngd Seven_Segment.pcf 
+par -w -intstyle ise -ol high -mt off Seven_Segment_map.ncd Seven_Segment.ncd Seven_Segment.pcf 
+bitgen -intstyle ise -f Seven_Segment.ut Seven_Segment.ncd 

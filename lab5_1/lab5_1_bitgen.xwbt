@@ -1,0 +1,8 @@
+INTSTYLE=ise
+INFILE=/home/ise/Share_with_vm/lab5_1/lab5_1.ncd
+OUTFILE=/home/ise/Share_with_vm/lab5_1/lab5_1.bit
+FAMILY=Spartan6
+PART=xc6slx9-3tqg144
+WORKINGDIR=/home/ise/Share_with_vm/lab5_1
+LICENSE=ISE
+USER_INFO=8416_11442_1478797146_620

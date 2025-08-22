@@ -1,0 +1,14 @@
+
+
+NET "b" LOC = P61;
+NET "a" LOC = P59;
+NET "x" LOC = P80;
+NET "y" LOC = P82;
+
+# PlanAhead Generated physical constraints 
+
+NET "c" LOC = P62;
+NET "d" LOC = P66;
+NET "s0" LOC = P82;
+NET "s2" LOC = P81;
+NET "s3" LOC = P80;

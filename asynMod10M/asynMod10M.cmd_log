@@ -1,0 +1,25 @@
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.xst" -ofn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc sss.ucf -p xc6slx9-tqg144-3 asynMod10M.ngc asynMod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asynMod10M_map.ncd asynMod10M.ngd asynMod10M.pcf 
+par -w -intstyle ise -ol high -mt off asynMod10M_map.ncd asynMod10M.ncd asynMod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asynMod10M.twx asynMod10M.ncd -o asynMod10M.twr asynMod10M.pcf -ucf sss.ucf 
+bitgen -intstyle ise -f asynMod10M.ut asynMod10M.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.xst" -ofn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc sss.ucf -p xc6slx9-tqg144-3 asynMod10M.ngc asynMod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asynMod10M_map.ncd asynMod10M.ngd asynMod10M.pcf 
+par -w -intstyle ise -ol high -mt off asynMod10M_map.ncd asynMod10M.ncd asynMod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asynMod10M.twx asynMod10M.ncd -o asynMod10M.twr asynMod10M.pcf -ucf sss.ucf 
+bitgen -intstyle ise -f asynMod10M.ut asynMod10M.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.xst" -ofn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc sss.ucf -p xc6slx9-tqg144-3 asynMod10M.ngc asynMod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asynMod10M_map.ncd asynMod10M.ngd asynMod10M.pcf 
+par -w -intstyle ise -ol high -mt off asynMod10M_map.ncd asynMod10M.ncd asynMod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asynMod10M.twx asynMod10M.ncd -o asynMod10M.twr asynMod10M.pcf -ucf sss.ucf 
+bitgen -intstyle ise -f asynMod10M.ut asynMod10M.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.xst" -ofn "/home/ise/Share_with_vm/asynMod10M/asynMod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc sss.ucf -p xc6slx9-tqg144-3 asynMod10M.ngc asynMod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asynMod10M_map.ncd asynMod10M.ngd asynMod10M.pcf 
+par -w -intstyle ise -ol high -mt off asynMod10M_map.ncd asynMod10M.ncd asynMod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asynMod10M.twx asynMod10M.ncd -o asynMod10M.twr asynMod10M.pcf -ucf sss.ucf 
+bitgen -intstyle ise -f asynMod10M.ut asynMod10M.ncd 
+sch2sym -intstyle ise -family spartan6 -refsym asynMod10M /home/ise/Share_with_vm/asynMod10M/asynMod10M.sch /home/ise/Share_with_vm/asynMod10M/asynMod10M.sym 

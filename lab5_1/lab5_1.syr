@@ -1,0 +1,1001 @@
+Release 14.7 - xst P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> 
+Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.01 secs
+ 
+--> 
+Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.01 secs
+ 
+--> 
+Reading design: lab5_1.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "lab5_1.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "lab5_1"
+Output Format                      : NGC
+Target Device                      : xc6slx9-3-tqg144
+
+---- Source Options
+Top Module Name                    : lab5_1
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 16
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "/home/ise/Share_with_vm/lab5_1/lab5_1.vf" into library work
+Parsing module <FJKC_HXILINX_lab5_1>.
+Parsing module <asynMod10_MUSER_lab5_1>.
+Parsing module <lol_MUSER_lab5_1>.
+Parsing module <segment_MUSER_lab5_1>.
+Parsing module <encode_MUSER_lab5_1>.
+Parsing module <lab5_1>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <lab5_1>.
+
+Elaborating module <encode_MUSER_lab5_1>.
+
+Elaborating module <AND2>.
+
+Elaborating module <INV>.
+
+Elaborating module <OR3>.
+
+Elaborating module <OR2>.
+
+Elaborating module <segment_MUSER_lab5_1>.
+
+Elaborating module <OR4>.
+
+Elaborating module <OR5>.
+
+Elaborating module <AND3>.
+
+Elaborating module <GND>.
+WARNING:HDLCompiler:1127 - "/home/ise/Share_with_vm/lab5_1/lab5_1.vf" Line 715: Assignment to XLXN_54 ignored, since the identifier is never used
+
+Elaborating module <lol_MUSER_lab5_1>.
+
+Elaborating module <asynMod10_MUSER_lab5_1>.
+
+Elaborating module <FJKC_HXILINX_lab5_1>.
+
+Elaborating module <VCC>.
+WARNING:HDLCompiler:1127 - "/home/ise/Share_with_vm/lab5_1/lab5_1.vf" Line 760: Assignment to XLXN_54 ignored, since the identifier is never used
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+    Set property "HU_SET = XLXI_13_4" for instance <XLXI_13>.
+INFO:Xst:3210 - "/home/ise/Share_with_vm/lab5_1/lab5_1.vf" line 708: Output port <Common> of the instance <XLXI_2> is unconnected or connected to loadless signal.
+    Summary:
+	no macro.
+Unit <lab5_1> synthesized.
+
+Synthesizing Unit <encode_MUSER_lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+    Summary:
+	no macro.
+Unit <encode_MUSER_lab5_1> synthesized.
+
+Synthesizing Unit <segment_MUSER_lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+    Summary:
+	no macro.
+Unit <segment_MUSER_lab5_1> synthesized.
+
+Synthesizing Unit <lol_MUSER_lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+    Summary:
+	no macro.
+Unit <lol_MUSER_lab5_1> synthesized.
+
+Synthesizing Unit <asynMod10_MUSER_lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+    Set property "HU_SET = XLXI_1_0" for instance <XLXI_1>.
+    Set property "HU_SET = XLXI_2_1" for instance <XLXI_2>.
+    Set property "HU_SET = XLXI_3_2" for instance <XLXI_3>.
+    Set property "HU_SET = XLXI_4_3" for instance <XLXI_4>.
+    Summary:
+	no macro.
+Unit <asynMod10_MUSER_lab5_1> synthesized.
+
+Synthesizing Unit <FJKC_HXILINX_lab5_1>.
+    Related source file is "/home/ise/Share_with_vm/lab5_1/lab5_1.vf".
+        INIT = 1'b0
+    Found 1-bit register for signal <Q>.
+    Summary:
+	inferred   1 D-type flip-flop(s).
+	inferred   2 Multiplexer(s).
+Unit <FJKC_HXILINX_lab5_1> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Registers                                            : 17
+ 1-bit register                                        : 17
+# Multiplexers                                         : 34
+ 1-bit 2-to-1 multiplexer                              : 34
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Registers                                            : 17
+ Flip-Flops                                            : 17
+# Multiplexers                                         : 34
+ 1-bit 2-to-1 multiplexer                              : 34
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <lab5_1> ...
+
+Optimizing unit <encode_MUSER_lab5_1> ...
+
+Optimizing unit <segment_MUSER_lab5_1> ...
+
+Optimizing unit <asynMod10_MUSER_lab5_1> ...
+
+Optimizing unit <lol_MUSER_lab5_1> ...
+
+Optimizing unit <FJKC_HXILINX_lab5_1> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block lab5_1, actual ratio is 0.
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 17
+ Flip-Flops                                            : 17
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : lab5_1.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 156
+#      AND2                        : 42
+#      AND3                        : 1
+#      GND                         : 1
+#      INV                         : 89
+#      OR2                         : 11
+#      OR3                         : 7
+#      OR4                         : 3
+#      OR5                         : 1
+#      VCC                         : 1
+# FlipFlops/Latches                : 17
+#      FDC                         : 17
+# Clock Buffers                    : 1
+#      BUFGP                       : 1
+# IO Buffers                       : 13
+#      IBUF                        : 3
+#      OBUF                        : 10
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 6slx9tqg144-3 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:              17  out of  11440     0%  
+ Number of Slice LUTs:                   89  out of   5720     1%  
+    Number used as Logic:                89  out of   5720     1%  
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:    106
+   Number with an unused Flip Flop:      89  out of    106    83%  
+   Number with an unused LUT:            17  out of    106    16%  
+   Number of fully used LUT-FF pairs:     0  out of    106     0%  
+   Number of unique control sets:        17
+
+IO Utilization: 
+ Number of IOs:                          14
+ Number of bonded IOBs:                  14  out of    102    13%  
+
+Specific Feature Utilization:
+ Number of BUFG/BUFGCTRLs:                1  out of     16     6%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+-------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)   | Load  |
+-----------------------------------+-------------------------+-------+
+XLXI_5/XLXI_3/Q                    | NONE(XLXI_5/XLXI_4/Q)   | 1     |
+XLXI_5/XLXI_2/Q                    | NONE(XLXI_5/XLXI_3/Q)   | 1     |
+XLXI_5/XLXI_1/Q                    | NONE(XLXI_5/XLXI_2/Q)   | 1     |
+clk                                | BUFGP                   | 1     |
+XLXI_6/XLXI_3/Q                    | NONE(XLXI_6/XLXI_4/Q)   | 1     |
+XLXI_6/XLXI_2/Q                    | NONE(XLXI_6/XLXI_3/Q)   | 1     |
+XLXI_6/XLXI_1/Q                    | NONE(XLXI_6/XLXI_2/Q)   | 1     |
+XLXN_25(XLXI_5/XLXI_9:O)           | NONE(*)(XLXI_6/XLXI_1/Q)| 1     |
+XLXI_7/XLXI_3/Q                    | NONE(XLXI_7/XLXI_4/Q)   | 1     |
+XLXI_7/XLXI_2/Q                    | NONE(XLXI_7/XLXI_3/Q)   | 1     |
+XLXI_7/XLXI_1/Q                    | NONE(XLXI_7/XLXI_2/Q)   | 1     |
+XLXN_27(XLXI_6/XLXI_9:O)           | NONE(*)(XLXI_7/XLXI_1/Q)| 1     |
+XLXI_8/XLXI_3/Q                    | NONE(XLXI_8/XLXI_4/Q)   | 1     |
+XLXI_8/XLXI_2/Q                    | NONE(XLXI_8/XLXI_3/Q)   | 1     |
+XLXI_8/XLXI_1/Q                    | NONE(XLXI_8/XLXI_2/Q)   | 1     |
+XLXN_28(XLXI_7/XLXI_9:O)           | NONE(*)(XLXI_8/XLXI_1/Q)| 1     |
+XLXN_30(XLXI_8/XLXI_9:O)           | NONE(*)(XLXI_13/Q)      | 1     |
+-----------------------------------+-------------------------+-------+
+(*) These 4 clock signal(s) are generated by combinatorial logic,
+and XST is not able to identify which are the primary clock signals.
+Please use the CLOCK_SIGNAL constraint to specify the clock signal(s) generated by combinatorial logic.
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Asynchronous Control Signals Information:
+----------------------------------------
+No asynchronous control signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -3
+
+   Minimum period: 2.809ns (Maximum Frequency: 355.967MHz)
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: 8.738ns
+   Maximum combinational path delay: 10.660ns
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_5/XLXI_3/Q'
+  Clock period: 2.775ns (frequency: 360.328MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.775ns (Levels of Logic = 2)
+  Source:            XLXI_5/XLXI_4/Q (FF)
+  Destination:       XLXI_5/XLXI_4/Q (FF)
+  Source Clock:      XLXI_5/XLXI_3/Q falling
+  Destination Clock: XLXI_5/XLXI_3/Q falling
+
+  Data Path: XLXI_5/XLXI_4/Q to XLXI_5/XLXI_4/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.961  Q (Q)
+     end scope: 'XLXI_5/XLXI_4:Q'
+     AND2:I1->O            5   0.223   0.714  XLXI_5/XLXI_9 (XLXN_25)
+     begin scope: 'XLXI_5/XLXI_4:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.775ns (1.100ns logic, 1.675ns route)
+                                       (39.6% logic, 60.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_5/XLXI_2/Q'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_5/XLXI_3/Q (FF)
+  Destination:       XLXI_5/XLXI_3/Q (FF)
+  Source Clock:      XLXI_5/XLXI_2/Q falling
+  Destination Clock: XLXI_5/XLXI_2/Q falling
+
+  Data Path: XLXI_5/XLXI_3/Q to XLXI_5/XLXI_3/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_5/XLXI_1/Q'
+  Clock period: 2.809ns (frequency: 355.967MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.809ns (Levels of Logic = 2)
+  Source:            XLXI_5/XLXI_2/Q (FF)
+  Destination:       XLXI_5/XLXI_2/Q (FF)
+  Source Clock:      XLXI_5/XLXI_1/Q falling
+  Destination Clock: XLXI_5/XLXI_1/Q falling
+
+  Data Path: XLXI_5/XLXI_2/Q to XLXI_5/XLXI_2/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.447   1.015  Q (Q)
+     end scope: 'XLXI_5/XLXI_2:Q'
+     AND2:I0->O            5   0.203   0.714  XLXI_5/XLXI_9 (XLXN_25)
+     begin scope: 'XLXI_5/XLXI_2:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.809ns (1.080ns logic, 1.729ns route)
+                                       (38.4% logic, 61.6% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'clk'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_5/XLXI_1/Q (FF)
+  Destination:       XLXI_5/XLXI_1/Q (FF)
+  Source Clock:      clk falling
+  Destination Clock: clk falling
+
+  Data Path: XLXI_5/XLXI_1/Q to XLXI_5/XLXI_1/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_6/XLXI_3/Q'
+  Clock period: 2.775ns (frequency: 360.328MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.775ns (Levels of Logic = 2)
+  Source:            XLXI_6/XLXI_4/Q (FF)
+  Destination:       XLXI_6/XLXI_4/Q (FF)
+  Source Clock:      XLXI_6/XLXI_3/Q falling
+  Destination Clock: XLXI_6/XLXI_3/Q falling
+
+  Data Path: XLXI_6/XLXI_4/Q to XLXI_6/XLXI_4/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.961  Q (Q)
+     end scope: 'XLXI_6/XLXI_4:Q'
+     AND2:I1->O            5   0.223   0.714  XLXI_6/XLXI_9 (XLXN_27)
+     begin scope: 'XLXI_6/XLXI_4:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.775ns (1.100ns logic, 1.675ns route)
+                                       (39.6% logic, 60.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_6/XLXI_2/Q'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_6/XLXI_3/Q (FF)
+  Destination:       XLXI_6/XLXI_3/Q (FF)
+  Source Clock:      XLXI_6/XLXI_2/Q falling
+  Destination Clock: XLXI_6/XLXI_2/Q falling
+
+  Data Path: XLXI_6/XLXI_3/Q to XLXI_6/XLXI_3/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_6/XLXI_1/Q'
+  Clock period: 2.809ns (frequency: 355.967MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.809ns (Levels of Logic = 2)
+  Source:            XLXI_6/XLXI_2/Q (FF)
+  Destination:       XLXI_6/XLXI_2/Q (FF)
+  Source Clock:      XLXI_6/XLXI_1/Q falling
+  Destination Clock: XLXI_6/XLXI_1/Q falling
+
+  Data Path: XLXI_6/XLXI_2/Q to XLXI_6/XLXI_2/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.447   1.015  Q (Q)
+     end scope: 'XLXI_6/XLXI_2:Q'
+     AND2:I0->O            5   0.203   0.714  XLXI_6/XLXI_9 (XLXN_27)
+     begin scope: 'XLXI_6/XLXI_2:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.809ns (1.080ns logic, 1.729ns route)
+                                       (38.4% logic, 61.6% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXN_25'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_6/XLXI_1/Q (FF)
+  Destination:       XLXI_6/XLXI_1/Q (FF)
+  Source Clock:      XLXN_25 falling
+  Destination Clock: XLXN_25 falling
+
+  Data Path: XLXI_6/XLXI_1/Q to XLXI_6/XLXI_1/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_7/XLXI_3/Q'
+  Clock period: 2.775ns (frequency: 360.328MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.775ns (Levels of Logic = 2)
+  Source:            XLXI_7/XLXI_4/Q (FF)
+  Destination:       XLXI_7/XLXI_4/Q (FF)
+  Source Clock:      XLXI_7/XLXI_3/Q falling
+  Destination Clock: XLXI_7/XLXI_3/Q falling
+
+  Data Path: XLXI_7/XLXI_4/Q to XLXI_7/XLXI_4/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.961  Q (Q)
+     end scope: 'XLXI_7/XLXI_4:Q'
+     AND2:I1->O            5   0.223   0.714  XLXI_7/XLXI_9 (XLXN_28)
+     begin scope: 'XLXI_7/XLXI_4:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.775ns (1.100ns logic, 1.675ns route)
+                                       (39.6% logic, 60.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_7/XLXI_2/Q'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_7/XLXI_3/Q (FF)
+  Destination:       XLXI_7/XLXI_3/Q (FF)
+  Source Clock:      XLXI_7/XLXI_2/Q falling
+  Destination Clock: XLXI_7/XLXI_2/Q falling
+
+  Data Path: XLXI_7/XLXI_3/Q to XLXI_7/XLXI_3/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_7/XLXI_1/Q'
+  Clock period: 2.809ns (frequency: 355.967MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.809ns (Levels of Logic = 2)
+  Source:            XLXI_7/XLXI_2/Q (FF)
+  Destination:       XLXI_7/XLXI_2/Q (FF)
+  Source Clock:      XLXI_7/XLXI_1/Q falling
+  Destination Clock: XLXI_7/XLXI_1/Q falling
+
+  Data Path: XLXI_7/XLXI_2/Q to XLXI_7/XLXI_2/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.447   1.015  Q (Q)
+     end scope: 'XLXI_7/XLXI_2:Q'
+     AND2:I0->O            5   0.203   0.714  XLXI_7/XLXI_9 (XLXN_28)
+     begin scope: 'XLXI_7/XLXI_2:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.809ns (1.080ns logic, 1.729ns route)
+                                       (38.4% logic, 61.6% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXN_27'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_7/XLXI_1/Q (FF)
+  Destination:       XLXI_7/XLXI_1/Q (FF)
+  Source Clock:      XLXN_27 falling
+  Destination Clock: XLXN_27 falling
+
+  Data Path: XLXI_7/XLXI_1/Q to XLXI_7/XLXI_1/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_8/XLXI_3/Q'
+  Clock period: 2.775ns (frequency: 360.328MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.775ns (Levels of Logic = 2)
+  Source:            XLXI_8/XLXI_4/Q (FF)
+  Destination:       XLXI_8/XLXI_4/Q (FF)
+  Source Clock:      XLXI_8/XLXI_3/Q falling
+  Destination Clock: XLXI_8/XLXI_3/Q falling
+
+  Data Path: XLXI_8/XLXI_4/Q to XLXI_8/XLXI_4/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.961  Q (Q)
+     end scope: 'XLXI_8/XLXI_4:Q'
+     AND2:I1->O            5   0.223   0.714  XLXI_8/XLXI_9 (XLXN_30)
+     begin scope: 'XLXI_8/XLXI_4:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.775ns (1.100ns logic, 1.675ns route)
+                                       (39.6% logic, 60.4% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_8/XLXI_2/Q'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_8/XLXI_3/Q (FF)
+  Destination:       XLXI_8/XLXI_3/Q (FF)
+  Source Clock:      XLXI_8/XLXI_2/Q falling
+  Destination Clock: XLXI_8/XLXI_2/Q falling
+
+  Data Path: XLXI_8/XLXI_3/Q to XLXI_8/XLXI_3/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXI_8/XLXI_1/Q'
+  Clock period: 2.809ns (frequency: 355.967MHz)
+  Total number of paths / destination ports: 2 / 2
+-------------------------------------------------------------------------
+Delay:               2.809ns (Levels of Logic = 2)
+  Source:            XLXI_8/XLXI_2/Q (FF)
+  Destination:       XLXI_8/XLXI_2/Q (FF)
+  Source Clock:      XLXI_8/XLXI_1/Q falling
+  Destination Clock: XLXI_8/XLXI_1/Q falling
+
+  Data Path: XLXI_8/XLXI_2/Q to XLXI_8/XLXI_2/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.447   1.015  Q (Q)
+     end scope: 'XLXI_8/XLXI_2:Q'
+     AND2:I0->O            5   0.203   0.714  XLXI_8/XLXI_9 (XLXN_30)
+     begin scope: 'XLXI_8/XLXI_2:CLR'
+     FDC:CLR                   0.430          Q
+    ----------------------------------------
+    Total                      2.809ns (1.080ns logic, 1.729ns route)
+                                       (38.4% logic, 61.6% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXN_28'
+  Clock period: 1.950ns (frequency: 512.794MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               1.950ns (Levels of Logic = 1)
+  Source:            XLXI_8/XLXI_1/Q (FF)
+  Destination:       XLXI_8/XLXI_1/Q (FF)
+  Source Clock:      XLXN_28 falling
+  Destination Clock: XLXN_28 falling
+
+  Data Path: XLXI_8/XLXI_1/Q to XLXI_8/XLXI_1/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.447   0.616  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      1.950ns (0.755ns logic, 1.195ns route)
+                                       (38.7% logic, 61.3% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'XLXN_30'
+  Clock period: 2.216ns (frequency: 451.233MHz)
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               2.216ns (Levels of Logic = 1)
+  Source:            XLXI_13/Q (FF)
+  Destination:       XLXI_13/Q (FF)
+  Source Clock:      XLXN_30 rising
+  Destination Clock: XLXN_30 rising
+
+  Data Path: XLXI_13/Q to XLXI_13/Q
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             11   0.447   0.882  Q (Q)
+     INV:I->O              1   0.206   0.579  Mmux_Q_Q_MUX_3_o11_INV_0 (Q_Q_MUX_3_o)
+     FDC:D                     0.102          Q
+    ----------------------------------------
+    Total                      2.216ns (0.755ns logic, 1.461ns route)
+                                       (34.1% logic, 65.9% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'XLXN_30'
+  Total number of paths / destination ports: 18 / 10
+-------------------------------------------------------------------------
+Offset:              8.738ns (Levels of Logic = 6)
+  Source:            XLXI_13/Q (FF)
+  Destination:       a41 (PAD)
+  Source Clock:      XLXN_30 rising
+
+  Data Path: XLXI_13/Q to a41
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q             11   0.447   0.882  Q (Q)
+     end scope: 'XLXI_13:Q'
+     INV:I->O              9   0.568   0.829  XLXI_14 (XLXN_57)
+     INV:I->O              1   0.568   0.944  XLXI_3/XLXI_23 (XLXI_3/XLXN_102)
+     AND2:I0->O            1   0.203   0.944  XLXI_3/XLXI_2 (XLXI_3/XLXN_9)
+     OR2:I0->O             1   0.203   0.579  XLXI_3/XLXI_21 (a41_OBUF)
+     OBUF:I->O                 2.571          a41_OBUF (a41)
+    ----------------------------------------
+    Total                      8.738ns (4.560ns logic, 4.178ns route)
+                                       (52.2% logic, 47.8% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 64 / 7
+-------------------------------------------------------------------------
+Delay:               10.660ns (Levels of Logic = 7)
+  Source:            D (PAD)
+  Destination:       a41 (PAD)
+
+  Data Path: D to a41
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O            22   1.222   1.133  D_IBUF (D_IBUF)
+     INV:I->O              1   0.568   0.944  XLXI_1/XLXI_12 (XLXI_1/XLXN_4)
+     AND2:I0->O            1   0.203   0.924  XLXI_1/XLXI_3 (XLXI_1/XLXN_31)
+     OR2:I1->O             1   0.223   0.924  XLXI_1/XLXI_46 (XLXN_7)
+     AND2:I1->O            1   0.223   0.924  XLXI_3/XLXI_3 (XLXI_3/XLXN_11)
+     OR2:I1->O             1   0.223   0.579  XLXI_3/XLXI_20 (b40_OBUF)
+     OBUF:I->O                 2.571          b40_OBUF (b40)
+    ----------------------------------------
+    Total                     10.660ns (5.233ns logic, 5.427ns route)
+                                       (49.1% logic, 50.9% route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock XLXI_5/XLXI_1/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_5/XLXI_1/Q|         |         |    2.809|         |
+XLXI_5/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_5/XLXI_2/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_5/XLXI_1/Q|         |         |    2.809|         |
+XLXI_5/XLXI_2/Q|         |         |    1.950|         |
+XLXI_5/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_5/XLXI_3/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_5/XLXI_1/Q|         |         |    2.809|         |
+XLXI_5/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_6/XLXI_1/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_6/XLXI_1/Q|         |         |    2.809|         |
+XLXI_6/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_6/XLXI_2/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_6/XLXI_1/Q|         |         |    2.809|         |
+XLXI_6/XLXI_2/Q|         |         |    1.950|         |
+XLXI_6/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_6/XLXI_3/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_6/XLXI_1/Q|         |         |    2.809|         |
+XLXI_6/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_7/XLXI_1/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_7/XLXI_1/Q|         |         |    2.809|         |
+XLXI_7/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_7/XLXI_2/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_7/XLXI_1/Q|         |         |    2.809|         |
+XLXI_7/XLXI_2/Q|         |         |    1.950|         |
+XLXI_7/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_7/XLXI_3/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_7/XLXI_1/Q|         |         |    2.809|         |
+XLXI_7/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_8/XLXI_1/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_8/XLXI_1/Q|         |         |    2.809|         |
+XLXI_8/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_8/XLXI_2/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_8/XLXI_1/Q|         |         |    2.809|         |
+XLXI_8/XLXI_2/Q|         |         |    1.950|         |
+XLXI_8/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXI_8/XLXI_3/Q
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_8/XLXI_1/Q|         |         |    2.809|         |
+XLXI_8/XLXI_3/Q|         |         |    2.775|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXN_25
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_6/XLXI_1/Q|         |         |    2.809|         |
+XLXI_6/XLXI_3/Q|         |         |    2.775|         |
+XLXN_25        |         |         |    1.950|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXN_27
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_7/XLXI_1/Q|         |         |    2.809|         |
+XLXI_7/XLXI_3/Q|         |         |    2.775|         |
+XLXN_27        |         |         |    1.950|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXN_28
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_8/XLXI_1/Q|         |         |    2.809|         |
+XLXI_8/XLXI_3/Q|         |         |    2.775|         |
+XLXN_28        |         |         |    1.950|         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock XLXN_30
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXN_30        |    2.216|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+XLXI_5/XLXI_1/Q|         |         |    2.809|         |
+XLXI_5/XLXI_3/Q|         |         |    2.775|         |
+clk            |         |         |    1.950|         |
+---------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 5.00 secs
+Total CPU time to Xst completion: 0.83 secs
+ 
+--> 
+
+
+Total memory usage is 483628 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    2 (   0 filtered)
+Number of infos    :    2 (   0 filtered)
+

@@ -1,0 +1,80 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+/opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/trce -intstyle ise -v 3 -s 3 -n
+3 -fastpaths -xml lab5_1.twx lab5_1.ncd -o lab5_1.twr lab5_1.pcf -ucf key.ucf
+
+Design file:              lab5_1.ncd
+Physical constraint file: lab5_1.pcf
+Device,package,speed:     xc6slx9,tqg144,C,-3 (PRODUCTION 1.23 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Clock to Setup on destination clock clk
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+clk            |         |         |         |    0.895|
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+B              |a41            |    7.335|
+B              |b40            |    8.037|
+B              |c35            |    7.689|
+B              |d34            |    7.335|
+B              |e32            |    7.656|
+B              |f29            |    8.444|
+B              |g27            |    9.019|
+C              |a41            |    7.336|
+C              |b40            |    7.901|
+C              |c35            |    7.701|
+C              |d34            |    7.332|
+C              |e32            |    7.432|
+C              |f29            |    8.221|
+C              |g27            |    8.363|
+D              |a41            |    7.304|
+D              |b40            |    7.740|
+D              |c35            |    7.307|
+D              |d34            |    7.378|
+D              |e32            |    7.607|
+D              |f29            |    8.395|
+D              |g27            |    8.575|
+---------------+---------------+---------+
+
+
+Analysis completed Sun Aug 17 11:31:09 2025 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 385 MB
+
+
+

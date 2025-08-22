@@ -1,0 +1,16 @@
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.xst" -ofn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ss.ucf -p xc6slx9-tqg144-3 asyn_1_sec.ngc asyn_1_sec.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asyn_1_sec_map.ncd asyn_1_sec.ngd asyn_1_sec.pcf 
+par -w -intstyle ise -ol high -mt off asyn_1_sec_map.ncd asyn_1_sec.ncd asyn_1_sec.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asyn_1_sec.twx asyn_1_sec.ncd -o asyn_1_sec.twr asyn_1_sec.pcf -ucf ss.ucf 
+bitgen -intstyle ise -f asyn_1_sec.ut asyn_1_sec.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.xst" -ofn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ss.ucf -p xc6slx9-tqg144-3 asyn_1_sec.ngc asyn_1_sec.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o asyn_1_sec_map.ncd asyn_1_sec.ngd asyn_1_sec.pcf 
+par -w -intstyle ise -ol high -mt off asyn_1_sec_map.ncd asyn_1_sec.ncd asyn_1_sec.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml asyn_1_sec.twx asyn_1_sec.ncd -o asyn_1_sec.twr asyn_1_sec.pcf -ucf ss.ucf 
+bitgen -intstyle ise -f asyn_1_sec.ut asyn_1_sec.ncd 
+sch2sym -intstyle ise -family spartan6 -refsym asyn_1_sec /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sch /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sym 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.xst" -ofn "/home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.syr" 
+sch2sym -intstyle ise -family spartan6 -refsym asyn_1_sec /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sch /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sym 
+sch2sym -intstyle ise -family spartan6 -w -refsym asyn_1_sec /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sch /home/ise/Share_with_vm/asyn_1_sec/asyn_1_sec.sym 

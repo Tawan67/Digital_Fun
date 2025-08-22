@@ -1,0 +1,5 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "cllk_in" LOC = P123;
+NET "mod20M_out" LOC = P82;

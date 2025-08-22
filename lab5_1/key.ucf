@@ -1,0 +1,18 @@
+
+# PlanAhead Generated physical constraints 
+
+
+NET "a41" LOC = P41;
+NET "B" LOC = P61;
+NET "C" LOC = P62;
+NET "b40" LOC = P40;
+NET "c35" LOC = P35;
+NET "clk" LOC = P123;
+NET "Com30" LOC = P30;
+NET "COm43" LOC = P43;
+NET "D" LOC = P66;
+NET "d34" LOC = P34;
+NET "e32" LOC = P32;
+NET "f29" LOC = P29;
+NET "g27" LOC = P27;
+NET "p26" LOC = P26;

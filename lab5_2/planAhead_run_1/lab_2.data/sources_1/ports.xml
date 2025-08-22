@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Interface Version="1" Minor="1">
+	<Ifc Id="ROOT" Top="1">
+		<Port Id="clk_in" Dir="IN"/>
+		<Port Id="b40" Dir="OUT"/>
+		<Port Id="b41" Dir="OUT"/>
+		<Port Id="com30" Dir="OUT"/>
+		<Port Id="c35" Dir="OUT"/>
+		<Port Id="d34" Dir="OUT"/>
+		<Port Id="e32" Dir="OUT"/>
+		<Port Id="f29" Dir="OUT"/>
+		<Port Id="g27" Dir="OUT"/>
+		<Port Id="p26" Dir="OUT"/>
+	</Ifc>
+</Interface>
+

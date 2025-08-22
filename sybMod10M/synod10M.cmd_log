@@ -1,0 +1,15 @@
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/sybMod10M/synod10M.xst" -ofn "/home/ise/Share_with_vm/sybMod10M/synod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc synMod10M.ucf -uc synod10M.ucf -p xc6slx9-tqg144-3 synod10M.ngc synod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o synod10M_map.ncd synod10M.ngd synod10M.pcf 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/sybMod10M/synod10M.xst" -ofn "/home/ise/Share_with_vm/sybMod10M/synod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc synod10M.ucf -uc synMod10M.ucf -p xc6slx9-tqg144-3 synod10M.ngc synod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o synod10M_map.ncd synod10M.ngd synod10M.pcf 
+par -w -intstyle ise -ol high -mt off synod10M_map.ncd synod10M.ncd synod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml synod10M.twx synod10M.ncd -o synod10M.twr synod10M.pcf -ucf synod10M.ucf -ucf synMod10M.ucf 
+bitgen -intstyle ise -f synod10M.ut synod10M.ncd 
+xst -intstyle ise -ifn "/home/ise/Share_with_vm/sybMod10M/synod10M.xst" -ofn "/home/ise/Share_with_vm/sybMod10M/synod10M.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc synMod10M.ucf -uc synod10M.ucf -p xc6slx9-tqg144-3 synod10M.ngc synod10M.ngd  
+map -intstyle ise -p xc6slx9-tqg144-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o synod10M_map.ncd synod10M.ngd synod10M.pcf 
+par -w -intstyle ise -ol high -mt off synod10M_map.ncd synod10M.ncd synod10M.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml synod10M.twx synod10M.ncd -o synod10M.twr synod10M.pcf -ucf synMod10M.ucf -ucf synod10M.ucf 
+bitgen -intstyle ise -f synod10M.ut synod10M.ncd 

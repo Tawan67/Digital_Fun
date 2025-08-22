@@ -1,0 +1,10 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:24:36 MDT 2013
+# Start of session at: Sun Aug  3 05:17:44 2025
+# Process ID: 3230
+# Log file: /home/ise/Share_with_vm/full_adder/planAhead_run_2/planAhead.log
+# Journal file: /home/ise/Share_with_vm/full_adder/planAhead_run_2/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source /home/ise/Share_with_vm/full_adder/pa.fromNetlist.tcl

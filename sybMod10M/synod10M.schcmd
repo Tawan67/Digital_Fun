@@ -1,0 +1,3 @@
+select figure at 3203 1261 8 -branches -sn=1
+select figure at 3191 1255 8 -branches -sn=1
+select figure at 3191 1255 8 -branches -all -sn=1

@@ -1,0 +1,9 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Sun Aug 17 02:58:31 2025
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "mod20M_out" LOCATE = SITE "P82" LEVEL 1;
+COMP "cllk_in" LOCATE = SITE "P123" LEVEL 1;
+SCHEMATIC END;
+

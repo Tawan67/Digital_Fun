@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:24:36 MDT 2013
+# Start of session at: Sun Aug 17 08:53:26 2025
+# Process ID: 2858
+# Log file: /home/ise/Share_with_vm/lab_2/planAhead_run_1/planAhead.log
+# Journal file: /home/ise/Share_with_vm/lab_2/planAhead_run_1/planAhead.jou
+#-----------------------------------------------------------
+start_gui
+source /home/ise/Share_with_vm/lab_2/pa.fromHdl.tcl
+update_compile_order -fileset sim_1
+startgroup
+set_property package_pin P40 [get_ports b40]
+endgroup
+startgroup
+set_property package_pin P41 [get_ports b41]
+endgroup
+startgroup
+set_property package_pin P35 [get_ports c35]
+endgroup
+startgroup
+set_property package_pin P112 [get_ports clk_in]
+endgroup
+set_property package_pin "" [get_ports [list  com30]]
+startgroup
+set_property package_pin P123 [get_ports clk_in]
+endgroup
+startgroup
+set_property package_pin P30 [get_ports com30]
+endgroup
+startgroup
+set_property package_pin P34 [get_ports d34]
+endgroup
+startgroup
+set_property package_pin P32 [get_ports e32]
+endgroup
+startgroup
+set_property package_pin P29 [get_ports f29]
+endgroup
+startgroup
+set_property package_pin P27 [get_ports g27]
+endgroup
+startgroup
+set_property package_pin P26 [get_ports p26]
+endgroup
+save_constraints

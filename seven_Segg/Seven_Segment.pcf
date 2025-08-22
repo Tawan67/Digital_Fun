@@ -1,0 +1,23 @@
+//! **************************************************************************
+// Written by: Map P.20131013 on Mon Aug 18 06:12:52 2025
+//! **************************************************************************
+
+SCHEMATIC START;
+COMP "XLXN_328" LOCATE = SITE "P44" LEVEL 1;
+COMP "XLXN_329" LOCATE = SITE "P43" LEVEL 1;
+COMP "Common" LOCATE = SITE "P30" LEVEL 1;
+COMP "a41" LOCATE = SITE "P41" LEVEL 1;
+COMP "b40" LOCATE = SITE "P40" LEVEL 1;
+COMP "c35" LOCATE = SITE "P35" LEVEL 1;
+COMP "d34" LOCATE = SITE "P34" LEVEL 1;
+COMP "e32" LOCATE = SITE "P32" LEVEL 1;
+COMP "f29" LOCATE = SITE "P29" LEVEL 1;
+COMP "g27" LOCATE = SITE "P27" LEVEL 1;
+COMP "A" LOCATE = SITE "P59" LEVEL 1;
+COMP "B" LOCATE = SITE "P61" LEVEL 1;
+COMP "C" LOCATE = SITE "P62" LEVEL 1;
+COMP "D" LOCATE = SITE "P66" LEVEL 1;
+COMP "XLXN_330" LOCATE = SITE "P33" LEVEL 1;
+COMP "p26" LOCATE = SITE "P26" LEVEL 1;
+SCHEMATIC END;
+

@@ -1,0 +1,99 @@
+#-----------------------------------------------------------
+# PlanAhead v14.7 (64-bit)
+# Build 321239 by xbuild on Fri Sep 27 19:24:36 MDT 2013
+# Start of session at: Mon Aug  4 06:27:07 2025
+# Process ID: 2606
+# Log file: /home/ise/Share_with_vm/full_adder/planAhead_run_3/planAhead.log
+# Journal file: /home/ise/Share_with_vm/full_adder/planAhead_run_3/planAhead.jou
+#-----------------------------------------------------------
+INFO: [Common 17-78] Attempting to get a license: PlanAhead
+INFO: [Common 17-290] Got license for PlanAhead
+INFO: [Common 17-86] Your PlanAhead license expires in -3018 day(s)
+INFO: [Device 21-36] Loading parts and site information from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/arch.xml
+Parsing RTL primitives file [/opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/rtl/prims/rtl_prims.xml]
+Finished parsing RTL primitives file [/opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/rtl/prims/rtl_prims.xml]
+start_gui
+source /home/ise/Share_with_vm/full_adder/pa.fromNetlist.tcl
+# create_project -name full_adder -dir "/home/ise/Share_with_vm/full_adder/planAhead_run_4" -part xc6slx9tqg144-3
+# set_property design_mode GateLvl [get_property srcset [current_run -impl]]
+# set_property edif_top_file "/home/ise/Share_with_vm/full_adder/full_adder.ngc" [ get_property srcset [ current_run ] ]
+# add_files -norecurse { {/home/ise/Share_with_vm/full_adder} }
+# set_param project.pinAheadLayout  yes
+# set_property target_constrs_file "default_mode.ucf" [current_fileset -constrset]
+Adding file '/home/ise/Share_with_vm/full_adder/default_mode.ucf' to fileset 'constrs_1'
+# add_files [list {default_mode.ucf}] -fileset [get_property constrset [current_run]]
+# link_design
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+Design is defaulting to project part: xc6slx9tqg144-3
+Release 14.7 - ngc2edif P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+Release 14.7 - ngc2edif P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+Reading design full_adder.ngc ...
+WARNING:NetListWriters:298 - No output is written to full_adder.xncf, ignored.
+Processing design ...
+   Preping design's networks ...
+   Preping design's macros ...
+  finished :Prep
+Writing EDIF netlist file full_adder.edif ...
+ngc2edif: Total memory usage is 103900 kilobytes
+
+Parsing EDIF File [./planAhead_run_4/full_adder.data/cache/full_adder_ngc_823b6cd7.edif]
+Finished Parsing EDIF File [./planAhead_run_4/full_adder.data/cache/full_adder_ngc_823b6cd7.edif]
+Loading clock regions from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/spartan6/spartan6lx/xc6slx9/ClockRegion.xml
+Loading clock buffers from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/spartan6/spartan6lx/xc6slx9/ClockBuffers.xml
+Loading package pin functions from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/spartan6/PinFunctions.xml...
+Loading package from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/spartan6/spartan6lx/xc6slx9/tqg144/Package.xml
+Loading io standards from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/./parts/xilinx/spartan6/IOStandards.xml
+Loading device configuration modes from /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/parts/xilinx/spartan6/ConfigModes.xml
+Loading list of drcs for the architecture : /opt/Xilinx/14.7/ISE_DS/PlanAhead/data/./parts/xilinx/spartan6/drc.xml
+Parsing UCF File [/home/ise/Share_with_vm/full_adder/default_mode.ucf]
+Finished Parsing UCF File [/home/ise/Share_with_vm/full_adder/default_mode.ucf]
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Phase 0 | Netlist Checksum: 10e07bc1
+link_design: Time (s): cpu = 00:00:02 ; elapsed = 00:00:14 . Memory (MB): peak = 2801.520 ; gain = 155.188
+startgroup
+set_property package_pin P1 [get_ports a]
+endgroup
+startgroup
+set_property package_pin P61 [get_ports b]
+endgroup
+startgroup
+set_property package_pin P81 [get_ports s2]
+endgroup
+startgroup
+set_property package_pin P59 [get_ports d]
+endgroup
+startgroup
+set_property package_pin P62 [get_ports c]
+endgroup
+startgroup
+set_property package_pin P1 [get_ports a]
+endgroup
+startgroup
+set_property package_pin P66 [get_ports b]
+endgroup
+startgroup
+set_property package_pin P61 [get_ports c]
+endgroup
+startgroup
+set_property package_pin P62 [get_ports b]
+endgroup
+startgroup
+set_property package_pin P66 [get_ports a]
+endgroup
+save_constraints
+exit
+ERROR: [#UNDEF] *** Exception: ui.h.b: Found deleted key in HTclEventBroker. Verify if the classes listed here call cleanup()
+HTclEvent: DEBUG_CORE_CONFIG_CHANGE   Classes: ui.views.aR 
+HTclEvent: SIGNAL_BUS_MODIFY   Classes: ui.views.aR 
+HTclEvent: SIGNAL_MODIFY   Classes: ui.views.aR 
+HTclEvent: DEBUG_PORT_CONFIG_CHANGE   Classes: ui.views.aR 
+ (See /home/ise/Share_with_vm/full_adder/planAhead_pid2606.debug)
+ERROR: [Common 17-39] 'stop_gui' failed due to earlier errors.
+INFO: [Common 17-206] Exiting PlanAhead at Mon Aug  4 06:30:56 2025...
+INFO: [Common 17-83] Releasing license: PlanAhead

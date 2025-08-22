@@ -1,0 +1,7 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "OSC" LOC = P123;
+NET "p82" LOC = P82;
+NET "p81" LOC = P81;
+NET "p80" LOC = P80;
